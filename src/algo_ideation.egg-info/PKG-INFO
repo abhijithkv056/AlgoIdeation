@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: algo-ideation
+Version: 0.1.0
+Summary: NSE 500 Intraday Algo Trading System (FYERS API v3)
+Requires-Python: >=3.11
+Requires-Dist: pandas>=2.2.0
+Requires-Dist: numpy>=1.26.0
+Requires-Dist: pyarrow>=15.0.0
+Requires-Dist: fyers-apiv3>=3.1.0
+Requires-Dist: pyotp>=2.9.0
+Requires-Dist: requests>=2.31.0
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: apscheduler>=3.10.4
+Requires-Dist: yfinance>=0.2.50
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: ruff>=0.4.0; extra == "dev"
