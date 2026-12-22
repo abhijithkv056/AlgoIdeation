@@ -1,0 +1,18 @@
+[Unit]
+Description=AlgoIdeation NSE 500 Intraday Trading Engine
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/AlgoIdeation
+Environment=TZ=Asia/Kolkata
+Environment=RUN_ENV=server
+EnvironmentFile=/home/ubuntu/AlgoIdeation/.env
+ExecStart=/home/ubuntu/AlgoIdeation/.venv/bin/python scripts/run_live.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
